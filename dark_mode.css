@@ -1,0 +1,134 @@
+/* dark-mode.css - Complete dark mode styles */
+.dark-mode {
+    --bg-primary: #0f172a;
+    --bg-secondary: #1e293b;
+    --text-primary: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --border-color: #334155;
+}
+
+.dark-mode body {
+    background: #0f172a !important;
+    color: #f1f5f9 !important;
+}
+
+.dark-mode .navbar {
+    background: rgba(15, 23, 42, 0.95) !important;
+    border-bottom-color: #334155 !important;
+}
+
+.dark-mode .logo h1 {
+    background: linear-gradient(135deg, #e2e8f0, #94a3b8) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+}
+
+.dark-mode .nav-links a {
+    color: #cbd5e1 !important;
+}
+
+.dark-mode .nav-links a:hover,
+.dark-mode .nav-links a.active {
+    color: #f1f5f9 !important;
+}
+
+.dark-mode .username {
+    background: #334155 !important;
+    color: #f1f5f9 !important;
+}
+
+/* Category page specific */
+.dark-mode .filters-sidebar,
+.dark-mode .products-section,
+.dark-mode .product-card,
+.dark-mode .category-card {
+    background: #1e293b !important;
+}
+
+.dark-mode .product-name,
+.dark-mode .filter-title {
+    color: #f1f5f9 !important;
+}
+
+.dark-mode .category-btn {
+    background: #1e293b !important;
+    border-color: #334155 !important;
+    color: #cbd5e1 !important;
+}
+
+.dark-mode .category-btn:hover,
+.dark-mode .category-btn.active {
+    background: linear-gradient(135deg, #3b82f6, #8b5cf6) !important;
+    color: white !important;
+}
+
+/* Cart page specific */
+.dark-mode .cart-items,
+.dark-mode .cart-summary,
+.dark-mode .empty-cart {
+    background: #1e293b !important;
+}
+
+.dark-mode .cart-header {
+    background: #334155 !important;
+    color: #cbd5e1 !important;
+}
+
+.dark-mode .quantity-btn {
+    background: #334155 !important;
+    border-color: #475569 !important;
+    color: #f1f5f9 !important;
+}
+
+/* About & Contact pages */
+.dark-mode .stat-card,
+.dark-mode .vision-card,
+.dark-mode .mission-card,
+.dark-mode .value-card,
+.dark-mode .team-card,
+.dark-mode .contact-info,
+.dark-mode .contact-form,
+.dark-mode .map-section,
+.dark-mode .faq-item {
+    background: #1e293b !important;
+}
+
+.dark-mode .stat-number {
+    color: #f1f5f9 !important;
+}
+
+.dark-mode .about-text p,
+.dark-mode .vision-card p,
+.dark-mode .mission-list li {
+    color: #94a3b8 !important;
+}
+
+/* Form elements */
+.dark-mode .form-group input,
+.dark-mode .form-group textarea,
+.dark-mode .form-group select {
+    background: #334155 !important;
+    border-color: #475569 !important;
+    color: #f1f5f9 !important;
+}
+
+.dark-mode .form-group label {
+    color: #cbd5e1 !important;
+}
+
+/* Footer */
+.dark-mode .footer {
+    background: linear-gradient(135deg, #020617, #0f172a) !important;
+}
+
+/* Dark mode toggle button */
+.dark-mode .dark-mode-toggle {
+    background: #334155 !important;
+    color: #f1f5f9 !important;
+}
+
+.dark-mode .dark-mode-toggle:hover {
+    background: linear-gradient(135deg, #3b82f6, #8b5cf6) !important;
+    color: white !important;
+}
+
